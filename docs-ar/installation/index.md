@@ -1,5 +1,18 @@
 # إعداد الحاسوب
 
+ابدأ بمشاهدة هذا الفيديو (3 دقائق ونصف، بالدارجة): يعرض خطوات التثبيت الست عشرة. وستجد الدليل المفصّل أسفله مباشرة.
+
+<div class="video-guide">
+  <video class="video-16x9" controls playsinline preload="none" width="1920" height="1080" poster="video/installation-16x9.jpg" aria-label="فيديو: إعداد الحاسوب لاستعمال INDIM@J">
+    <source src="video/installation-16x9.mp4" type="video/mp4">
+    <a href="video/installation-16x9.mp4">تحميل الفيديو</a>
+  </video>
+  <video class="video-9x16" controls playsinline preload="none" width="1080" height="1920" poster="video/installation-9x16.jpg" aria-label="فيديو: إعداد الحاسوب لاستعمال INDIM@J">
+    <source src="video/installation-9x16.mp4" type="video/mp4">
+    <a href="video/installation-9x16.mp4">تحميل الفيديو</a>
+  </video>
+</div>
+
 يشرح هذا الجزء تثبيت وإعداد حاسوب العمل للولوج إلى INDIM@J، على أربع مراحل.
 
 !!! note "قبل البدء"

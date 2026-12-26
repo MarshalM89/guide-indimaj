@@ -1,5 +1,18 @@
 # Installation du poste
 
+Commencez par cette vidéo de 3 minutes 30 : elle montre les 16 étapes de l'installation. Le guide détaillé se trouve juste en dessous.
+
+<div class="video-guide">
+  <video class="video-16x9" controls playsinline preload="none" width="1920" height="1080" poster="video/installation-16x9.jpg" aria-label="Vidéo : installer et configurer le poste pour INDIM@J">
+    <source src="video/installation-16x9.mp4" type="video/mp4">
+    <a href="video/installation-16x9.mp4">Télécharger la vidéo</a>
+  </video>
+  <video class="video-9x16" controls playsinline preload="none" width="1080" height="1920" poster="video/installation-9x16.jpg" aria-label="Vidéo : installer et configurer le poste pour INDIM@J">
+    <source src="video/installation-9x16.mp4" type="video/mp4">
+    <a href="video/installation-9x16.mp4">Télécharger la vidéo</a>
+  </video>
+</div>
+
 Cette partie décrit l'installation et la configuration d'un poste de travail pour accéder à INDIM@J, en quatre phases.
 
 !!! note "Avant de commencer"

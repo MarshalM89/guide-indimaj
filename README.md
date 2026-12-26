@@ -30,6 +30,7 @@ docs/
 ├── index.md                         Accueil
 ├── installation/
 │   ├── index.md                     Introduction et prérequis
+│   ├── video/                       Vidéo de présentation, 16:9 et 9:16 (téléphone)
 │   ├── navigateurs/                 Phase 1 — étapes 1 à 3
 │   ├── certificat/                  Phase 2 — étapes 4 à 7
 │   ├── java/                        Phase 3 — étapes 8 à 14
@@ -66,4 +67,4 @@ Le bouton de langue, en haut de page, ouvre la même page dans l'autre langue. P
 
 Les captures d'écran et les guides PDF restent uniquement dans `docs/` : la version arabe les reprend automatiquement.
 
-Exception : la vidéo MFA existe dans les deux langues, sous les mêmes noms de fichiers (`docs/mfa/video/` en français, `docs-ar/mfa/video/` en darija).
+Exception : les vidéos (installation et MFA) existent dans les deux langues, sous les mêmes noms de fichiers (dossiers `video/` : français dans `docs/`, darija dans `docs-ar/`).
