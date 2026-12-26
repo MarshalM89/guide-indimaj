@@ -44,6 +44,7 @@ docs/
 │   ├── assistance/                  Réinitialisation et contacts
 │   ├── faq/                         Questions fréquentes
 │   ├── img/                         Captures d'écran (données personnelles floutées)
+│   ├── video/                       Vidéo de présentation, 16:9 et 9:16 (téléphone)
 │   └── telechargements/             Guides PDF (français, arabe)
 ├── depannage/                       Fiches de dépannage
 └── assets/                          Logo, feuille de style, bouton de langue (langue.js)
@@ -64,3 +65,5 @@ Le bouton de langue, en haut de page, ouvre la même page dans l'autre langue. P
 - la page doit être ajoutée au menu (`nav`) de `mkdocs.yml` et de `mkdocs.ar.yml`.
 
 Les captures d'écran et les guides PDF restent uniquement dans `docs/` : la version arabe les reprend automatiquement.
+
+Exception : la vidéo MFA existe dans les deux langues, sous les mêmes noms de fichiers (`docs/mfa/video/` en français, `docs-ar/mfa/video/` en darija).
