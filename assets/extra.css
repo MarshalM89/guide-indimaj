@@ -87,3 +87,29 @@
 [data-md-color-scheme="slate"] .md-typeset .opt-off {
   color: #F08A7E;
 }
+
+/* Vidéo MFA : format 16:9 par défaut, format 9:16 sur téléphone (dans les deux orientations) */
+.video-mfa {
+  margin: 1.2rem 0 2rem;
+}
+.video-mfa video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.video-mfa .video-9x16 {
+  display: none;
+}
+@media (pointer: coarse) and (max-width: 599px), (pointer: coarse) and (max-height: 599px) {
+  .video-mfa .video-16x9 {
+    display: none;
+  }
+  .video-mfa .video-9x16 {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 85vh;
+    margin: 0 auto;
+  }
+}
