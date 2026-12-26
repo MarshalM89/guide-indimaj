@@ -1,5 +1,18 @@
 # المصادقة الثنائية (MFA)
 
+ابدأ بمشاهدة هذا الفيديو (دقيقتان، بالدارجة): يشرح كيفية تفعيل المصادقة الثنائية واستعمالها. وستجد الدليل المفصّل أسفله مباشرة.
+
+<div class="video-mfa">
+  <video class="video-16x9" controls playsinline preload="none" width="1920" height="1080" poster="video/mfa-16x9.jpg" aria-label="فيديو: تفعيل المصادقة الثنائية في INDIM@J">
+    <source src="video/mfa-16x9.mp4" type="video/mp4">
+    <a href="video/mfa-16x9.mp4">تحميل الفيديو</a>
+  </video>
+  <video class="video-9x16" controls playsinline preload="none" width="1080" height="1920" poster="video/mfa-9x16.jpg" aria-label="فيديو: تفعيل المصادقة الثنائية في INDIM@J">
+    <source src="video/mfa-9x16.mp4" type="video/mp4">
+    <a href="video/mfa-9x16.mp4">تحميل الفيديو</a>
+  </video>
+</div>
+
 ## ما هي المصادقة الثنائية؟ { #presentation }
 
 لحماية حسابك في INDIM@J بشكل أفضل، أصبح الدخول يتم **على مرحلتين**:
