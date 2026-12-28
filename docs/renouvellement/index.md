@@ -1,5 +1,18 @@
 # Renouvellement du certificat
 
+Commencez par cette vidéo de 2 minutes : elle montre les 7 étapes du renouvellement. Le guide détaillé se trouve juste en dessous.
+
+<div class="video-guide">
+  <video class="video-16x9" controls playsinline preload="none" width="1920" height="1080" poster="video/renouvellement-16x9.jpg" aria-label="Vidéo : renouveler le certificat d'accès à INDIM@J">
+    <source src="video/renouvellement-16x9.mp4" type="video/mp4">
+    <a href="video/renouvellement-16x9.mp4">Télécharger la vidéo</a>
+  </video>
+  <video class="video-9x16" controls playsinline preload="none" width="1080" height="1920" poster="video/renouvellement-9x16.jpg" aria-label="Vidéo : renouveler le certificat d'accès à INDIM@J">
+    <source src="video/renouvellement-9x16.mp4" type="video/mp4">
+    <a href="video/renouvellement-9x16.mp4">Télécharger la vidéo</a>
+  </video>
+</div>
+
 Ce guide permet de remplacer un certificat d'accès expiré, en 7 étapes.
 
 !!! warning "Navigateur obligatoire"

@@ -1,5 +1,18 @@
 # تجديد الشهادة
 
+ابدأ بمشاهدة هذا الفيديو (دقيقتان، بالدارجة): يعرض خطوات التجديد السبع. وستجد الدليل المفصّل أسفله مباشرة.
+
+<div class="video-guide">
+  <video class="video-16x9" controls playsinline preload="none" width="1920" height="1080" poster="video/renouvellement-16x9.jpg" aria-label="فيديو: تجديد شهادة الولوج إلى INDIM@J">
+    <source src="video/renouvellement-16x9.mp4" type="video/mp4">
+    <a href="video/renouvellement-16x9.mp4">تحميل الفيديو</a>
+  </video>
+  <video class="video-9x16" controls playsinline preload="none" width="1080" height="1920" poster="video/renouvellement-9x16.jpg" aria-label="فيديو: تجديد شهادة الولوج إلى INDIM@J">
+    <source src="video/renouvellement-9x16.mp4" type="video/mp4">
+    <a href="video/renouvellement-9x16.mp4">تحميل الفيديو</a>
+  </video>
+</div>
+
 يمكّنك هذا الدليل من استبدال شهادة ولوج منتهية الصلاحية، في 7 خطوات.
 
 !!! warning "متصفح إلزامي"

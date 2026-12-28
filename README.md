@@ -36,7 +36,7 @@ docs/
 │   ├── java/                        Phase 3 — étapes 8 à 14
 │   ├── finalisation-firefox/        Phase 4 — étapes 15 et 16
 │   └── verification/                Liste de vérification finale
-├── renouvellement/                  Renouvellement d'un certificat expiré
+├── renouvellement/                  Renouvellement d'un certificat expiré (vidéo dans `video/`)
 ├── mfa/                             Double authentification (MFA)
 │   ├── index.md                     Présentation, prérequis, guides PDF
 │   ├── installer/                   Étape 1 — Google Authenticator
@@ -67,4 +67,4 @@ Le bouton de langue, en haut de page, ouvre la même page dans l'autre langue. P
 
 Les captures d'écran et les guides PDF restent uniquement dans `docs/` : la version arabe les reprend automatiquement.
 
-Exception : les vidéos (installation et MFA) existent dans les deux langues, sous les mêmes noms de fichiers (dossiers `video/` : français dans `docs/`, darija dans `docs-ar/`).
+Exception : les vidéos (installation, renouvellement et MFA) existent dans les deux langues, sous les mêmes noms de fichiers (dossiers `video/` : français dans `docs/`, darija dans `docs-ar/`).
