@@ -1,0 +1,6 @@
+{#- Choix de la langue en toutes lettres (remplace l'icône et son menu déroulant) -#}
+<div class="md-header__option langue" role="group" aria-label="{{ lang.t('select.language') }}">
+  {% for alt in config.extra.alternate %}
+    <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}" class="langue__lien{% if alt.lang == config.theme.language %} langue__lien--actif{% endif %}"{% if alt.lang == config.theme.language %} aria-current="true"{% endif %}>{{ alt.name }}</a>
+  {% endfor %}
+</div>
