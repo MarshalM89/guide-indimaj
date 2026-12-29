@@ -57,7 +57,7 @@ theme:
         icon: material/brightness-4
         name: اتباع وضع النظام
 
-# Bouton de langue : le lien français remonte à la racine du site
+# Choix de la langue : le lien français remonte à la racine du site
 extra:
   alternate:
     - name: Français
