@@ -6,6 +6,47 @@
   height: 36px;
 }
 
+/* Choix de la langue : « Français | العربية » en haut de page */
+.md-header .langue {
+  display: flex;
+  flex-shrink: 0;
+  align-self: center;
+  margin: 0 0.4rem;
+  overflow: hidden;
+  max-width: none;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 0.2rem;
+  background-color: rgba(0, 0, 0, 0.15);
+}
+.langue__lien {
+  padding: 0 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  color: #fff;
+  white-space: nowrap;
+}
+.langue__lien:hover,
+.langue__lien:focus {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+.langue__lien--actif,
+.langue__lien--actif:hover,
+.langue__lien--actif:focus {
+  background-color: #fff;
+  color: #8B3A05;
+  cursor: default;
+}
+/* Téléphone : seule l'autre langue est proposée, faute de place */
+@media (max-width: 599px) {
+  .langue__lien {
+    line-height: 1.7rem;
+  }
+  .langue__lien--actif {
+    display: none;
+  }
+}
+
 /* Pied de page (copyright) masqué ; les liens Précédent / Suivant restent affichés */
 .md-footer-meta__inner {
   display: none;
