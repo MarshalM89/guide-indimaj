@@ -697,6 +697,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dep-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      ج — الخطأ « Keystore was tampered with » عند استيراد الشهادة
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -749,6 +758,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dep-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      ج — الخطأ « Keystore was tampered with » عند استيراد الشهادة
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -765,7 +783,7 @@
 
 
 <h1 id="_1">حل المشاكل<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>تُستعمل هذه البطاقات فقط إذا لم يعمل INDIM@J بشكل صحيح بعد التثبيت.</p>
+<p>تُستعمل هذه البطاقات فقط إذا لم يعمل INDIM@J بشكل صحيح بعد التثبيت، أو إذا ظهر خطأ عند استيراد الشهادة.</p>
 <div class="admonition tip">
 <p class="admonition-title">انتهت صلاحية الشهادة؟</p>
 <p>إذا عرض Firefox الرمز <code>SSL_ERROR_EXPIRED_CERT_ALERT</code>، فاتبع بدلاً من ذلك دليل <a href="../renouvellement/">تجديد الشهادة</a>.</p>
@@ -805,6 +823,56 @@
 <li>تأكد من ظهور <strong>سطر واحد فقط</strong> في اللائحة.</li>
 <li>إذا ظهرت عدة إصدارات، احذف الإصدارات الأخرى عبر <strong>Panneau de configuration</strong> › <strong>Programmes et fonctionnalités</strong>.</li>
 </ol>
+<h2 id="dep-c">ج — الخطأ « Keystore was tampered with » عند استيراد الشهادة<a class="headerlink" href="#dep-c" title="Permanent link">&para;</a></h2>
+<p>عند استيراد الشهادة إلى Java (<a href="../installation/java/#etape-12">الخطوة 12</a>)، قد تعرض نافذة <strong>Erreur d'application — Exception générale</strong> الرسالة التالية:</p>
+<p><code>IOException: Keystore was tampered with, or password was incorrect</code></p>
+<figure>
+  <a class="glightbox" href="erreur-keystore.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="خطأ Java: Keystore was tampered with, or password was incorrect" src="erreur-keystore.png" width="480" /></a>
+<br />
+<figcaption>Java › Sécurité › Gérer les certificats (رسالة الخطأ عند الاستيراد)</figcaption>
+</figure>
+<p>يعني هذا الخطأ أن Java لا يستطيع قراءة ملف الشهادات الخاص به: فالملف على الأرجح تالف، أو محمي بكلمة مرور أخرى. لحل المشكل، احذف الملفين <strong>trusted.certs</strong> و <strong>trusted.clientcerts</strong>، ثم أعد الاستيراد.</p>
+<ol>
+<li>في رسالة الخطأ، اضغط على <strong>OK</strong>، ثم على <strong>Fermer</strong>.</li>
+<li>أغلق لوحة إعدادات Java، وكذلك INDIM@J والمتصفح إذا كانا مفتوحين.</li>
+<li>افتح <strong>Explorateur de fichiers</strong> في Windows.</li>
+<li>
+<p>في شريط العنوان، ألصق المسار التالي، ثم اضغط على <strong>Entrée</strong>:</p>
+<div class="highlight"><pre><span></span><code>%USERPROFILE%\AppData\LocalLow\Sun\Java\Deployment\security
+</code></pre></div>
+<p>يوافق هذا المسار المجلد التالي (مع اسم المستعمل الخاص بك مكان <code>&lt;votre_nom&gt;</code>):</p>
+<p><code>C:\Users\&lt;votre_nom&gt;\AppData\LocalLow\Sun\Java\Deployment\security</code></p>
+<div class="admonition info">
+<p class="admonition-title">للعلم</p>
+<p>المجلد <strong>AppData</strong> مخفي تلقائياً في Windows. إلصاق المسار في شريط العنوان يتيح الوصول إليه دون إظهار العناصر المخفية.</p>
+</div>
+</li>
+<li>
+<p>حدّد مكان الملفين <strong>trusted.certs</strong> و <strong>trusted.clientcerts</strong>، كما في الصورة.</p>
+<p><figure markdown="span">
+  <a class="glightbox" href="fichiers-trusted.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="مجلد security الخاص بـ Java مع تأطير الملفين trusted.certs و trusted.clientcerts" src="fichiers-trusted.png" width="630" /></a>
+  <figcaption>مجلد security: الملفان المطلوب حذفهما هما trusted.certs و trusted.clientcerts</figcaption>
+</figure></p>
+</li>
+<li>
+<p>اختر الملفين <strong>trusted.certs</strong> و <strong>trusted.clientcerts</strong> (أبقِ الضغط على زر <strong>Ctrl</strong> لاختيارهما معاً).</p>
+</li>
+<li>
+<p>احذفهما: اضغط على زر <strong>Suppr</strong>، أو انقر بالزر الأيمن ثم اختر <strong>Supprimer</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">مهم</p>
+<p><strong>لا</strong> تحذف الملف <strong>exception.sites</strong>: فهو يحتوي على لائحة المواقع المسموح بها في Java (<a href="../installation/java/#etape-11">الخطوة 11</a>).</p>
+</div>
+</li>
+<li>
+<p>أعد فتح لوحة إعدادات Java (انظر <a href="../installation/java/#etape-10">الخطوة 10</a>).</p>
+</li>
+<li>أعد استيراد الشهادة (انظر <a href="../installation/java/#etape-12">الخطوة 12</a>): <strong>Sécurité</strong> › <strong>Gérer les certificats</strong>.</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">للعلم</p>
+<p>تُحذف الشهادات المستوردة سابقاً في Java مع هذين الملفين، لذلك يجب إعادة استيراد الشهادة. ويعيد Java إنشاء الملفين تلقائياً عند الاستيراد الجديد.</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">المشكل مستمر؟</p>
 <p>اتصل بفريق INDIM@J: <a href="mailto:equipe_indimaj@tgr.gov.ma">equipe_indimaj@tgr.gov.ma</a></p>

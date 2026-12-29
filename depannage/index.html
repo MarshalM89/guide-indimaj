@@ -695,6 +695,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dep-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      C — Erreur « Keystore was tampered with » à l'import du certificat
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -747,6 +756,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dep-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      C — Erreur « Keystore was tampered with » à l'import du certificat
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -763,7 +781,7 @@
 
 
 <h1 id="depannage">Dépannage<a class="headerlink" href="#depannage" title="Permanent link">&para;</a></h1>
-<p>Ces fiches sont à utiliser uniquement si INDIM@J ne fonctionne pas correctement après l'installation.</p>
+<p>Ces fiches sont à utiliser uniquement si INDIM@J ne fonctionne pas correctement après l'installation, ou si une erreur apparaît à l'import du certificat.</p>
 <div class="admonition tip">
 <p class="admonition-title">Certificat expiré ?</p>
 <p>Si Firefox affiche le code <code>SSL_ERROR_EXPIRED_CERT_ALERT</code>, suivez plutôt le guide <a href="../renouvellement/">Renouvellement du certificat</a>.</p>
@@ -803,6 +821,55 @@
 <li>Vérifiez qu'<strong>une seule ligne</strong> apparaît dans la liste.</li>
 <li>Si plusieurs versions apparaissent, désinstallez les autres via <strong>Panneau de configuration</strong> › <strong>Programmes et fonctionnalités</strong>.</li>
 </ol>
+<h2 id="dep-c">C — Erreur « Keystore was tampered with » à l'import du certificat<a class="headerlink" href="#dep-c" title="Permanent link">&para;</a></h2>
+<p>Lors de l'importation du certificat dans Java (<a href="../installation/java/#etape-12">étape 12</a>), la fenêtre <strong>Erreur d'application — Exception générale</strong> peut afficher le message suivant :</p>
+<p><code>IOException: Keystore was tampered with, or password was incorrect</code></p>
+<figure>
+  <a class="glightbox" href="erreur-keystore.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Erreur d'application Java : Keystore was tampered with, or password was incorrect" src="erreur-keystore.png" width="480" /></a>
+<br />
+<figcaption>Java › Sécurité › Gérer les certificats : message d'erreur à l'importation</figcaption>
+</figure>
+<p>Cette erreur signifie que Java ne parvient pas à lire son fichier de certificats : il est probablement endommagé, ou protégé par un autre mot de passe. Pour corriger le problème, supprimez les fichiers <strong>trusted.certs</strong> et <strong>trusted.clientcerts</strong>, puis refaites l'import.</p>
+<ol>
+<li>Dans le message d'erreur, cliquez sur <strong>OK</strong>, puis sur <strong>Fermer</strong>.</li>
+<li>Fermez le panneau de configuration Java, ainsi qu'INDIM@J et votre navigateur s'ils sont ouverts.</li>
+<li>Ouvrez l'<strong>Explorateur de fichiers</strong> de Windows.</li>
+<li>
+<p>Dans la barre d'adresse, collez le chemin suivant, puis appuyez sur <strong>Entrée</strong> :</p>
+<div class="highlight"><pre><span></span><code>%USERPROFILE%\AppData\LocalLow\Sun\Java\Deployment\security
+</code></pre></div>
+<p>Ce chemin correspond à <code>C:\Users\&lt;votre_nom&gt;\AppData\LocalLow\Sun\Java\Deployment\security</code>.</p>
+<div class="admonition info">
+<p class="admonition-title">À savoir</p>
+<p>Le dossier <strong>AppData</strong> est masqué par défaut dans Windows. Coller le chemin dans la barre d'adresse permet d'y accéder sans afficher les éléments masqués.</p>
+</div>
+</li>
+<li>
+<p>Repérez les fichiers <strong>trusted.certs</strong> et <strong>trusted.clientcerts</strong>, comme sur la capture.</p>
+<p><figure markdown="span">
+  <a class="glightbox" href="fichiers-trusted.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Dossier security de Java avec les fichiers trusted.certs et trusted.clientcerts entourés" src="fichiers-trusted.png" width="630" /></a>
+  <figcaption>Dossier security : fichiers à supprimer, trusted.certs et trusted.clientcerts</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Sélectionnez les deux fichiers <strong>trusted.certs</strong> et <strong>trusted.clientcerts</strong> (maintenez la touche <strong>Ctrl</strong> enfoncée pour les sélectionner ensemble).</p>
+</li>
+<li>
+<p>Supprimez-les : appuyez sur la touche <strong>Suppr</strong> ou faites un clic droit, puis <strong>Supprimer</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Important</p>
+<p>Ne supprimez <strong>pas</strong> le fichier <strong>exception.sites</strong> : il contient la liste des sites autorisés par Java (<a href="../installation/java/#etape-11">étape 11</a>).</p>
+</div>
+</li>
+<li>
+<p>Rouvrez le panneau de configuration Java (voir l'<a href="../installation/java/#etape-10">étape 10</a>).</p>
+</li>
+<li>Recommencez l'importation du certificat (voir l'<a href="../installation/java/#etape-12">étape 12</a>) : <strong>Sécurité</strong> › <strong>Gérer les certificats</strong>.</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">À savoir</p>
+<p>Les certificats déjà importés dans Java sont supprimés avec ces fichiers : il faut donc réimporter le certificat. Java recrée automatiquement les fichiers lors du nouvel import.</p>
+</div>
 <div class="admonition info">
 <p class="admonition-title">Le problème persiste ?</p>
 <p>Contactez l'équipe INDIM@J : <a href="mailto:equipe_indimaj@tgr.gov.ma">equipe_indimaj@tgr.gov.ma</a></p>
