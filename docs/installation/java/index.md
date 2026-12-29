@@ -75,6 +75,9 @@
 5. Saisissez le **mot de passe de sauvegarde** du certificat.
 6. Si un second mot de passe est demandé, cliquez sur **OK** sans rien saisir.
 
+!!! warning "Message « Keystore was tampered with » ?"
+    Si cette erreur apparaît à l'import, suivez la [fiche C du dépannage](../../depannage/index.md#dep-c), puis recommencez cette étape.
+
 <figure markdown="span">
   ![Sélection du fichier certificat](importer-certificat.png){ width="760" }
   <figcaption>Sélection du fichier certificat</figcaption>

@@ -75,6 +75,9 @@
 5. أدخل **كلمة مرور الحفظ** الخاصة بالشهادة.
 6. إذا طُلبت كلمة مرور ثانية، اضغط على **OK** دون كتابة أي شيء.
 
+!!! warning "ظهرت الرسالة « Keystore was tampered with »؟"
+    إذا ظهر هذا الخطأ عند الاستيراد، فاتبع [البطاقة ج في صفحة حل المشاكل](../../depannage/index.md#dep-c)، ثم أعد هذه الخطوة.
+
 <figure markdown="span">
   ![اختيار ملف الشهادة](importer-certificat.png){ width="760" }
   <figcaption>اختيار ملف الشهادة</figcaption>
